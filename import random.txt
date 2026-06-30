@@ -1,0 +1,30 @@
+import random
+
+def get_guess():
+
+    while True:
+        
+        user_input = input("Enter your guess:")
+
+        try:
+            guess = int(user_input)
+
+            return guess
+        except ValueError:
+
+            print(" Please enter a valid number!\n")
+
+            def give_hint(guess, secret_number):
+
+                if guess < secret_number:
+                    print("too low! the secret number is higher.\n")
+                elif guess > secret_number:
+                    print("too high! the secret number is lower.\n")
+
+
+                    def play_game():
+                        min_number = 1
+                        max_number = 100
+
+                        secret_number = random.randint(min_number, max_number)
+                        
